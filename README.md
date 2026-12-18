@@ -1,3 +1,8 @@
-# github-learning-journal
-I am building a public learning journal on GitHub whose content explains collaboration so its history will show why planned and reviewed changes are clearer than an immediate change to main.
-A hands-on journal for learning GitHub flow.
+# GitHub Learning Journal
+
+This repository records what I learn about GitHub by using GitHub flow.
+
+## What I am learning
+
+- A repository stores project files and their history.
+- The `main` branch is the current shared version of this journal.
